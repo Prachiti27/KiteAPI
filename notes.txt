@@ -1,0 +1,11 @@
+WSGI 
+-> Web server gateway interface
+->It's a standard interface between web servers and pythin web applications
+->A WSGI framework is a Python web framework that is built to work with WSGI servers like Gunicorn, uWSGI, or mod_wsgi 
+e.g Flask,Django,Bottle
+->Synchronous
+limitations:
+->slower for real-time or async tasks
+->cannot handle long-lived connections like sockets efficiently
+
+->environ = contains information about the request
